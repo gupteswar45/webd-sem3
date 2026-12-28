@@ -1,0 +1,15 @@
+{
+  "name": "experiment-9-student-rest-api",
+  "version": "1.0.0",
+  "description": "FSD Workshop Semester 3 - Experiment 9: Student REST API using Express.js, MongoDB and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1"
+  }
+}

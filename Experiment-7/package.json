@@ -1,0 +1,13 @@
+{
+  "name": "experiment-7-mongodb-studentdb",
+  "version": "1.0.0",
+  "description": "FSD Workshop Semester 3 - Experiment 7: MongoDB database studentDB with students collection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.10.1"
+  }
+}

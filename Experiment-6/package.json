@@ -1,0 +1,12 @@
+{
+  "name": "experiment-6-express-html-pages",
+  "version": "1.0.0",
+  "description": "FSD Workshop Semester 3 - Experiment 6: Express.js server with Home, About, and Contact HTML pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
